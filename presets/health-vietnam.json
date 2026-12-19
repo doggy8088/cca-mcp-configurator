@@ -1,0 +1,10 @@
+{
+  "id": "health-vietnam",
+  "name": "Health Vietnam MCP",
+  "description": "免費免認證遠端醫療參考 MCP 伺服器，提供循證醫學指南檢索、知識圖譜與 WHO 亞太臨床計算機 (<a href=\"https://github.com/healthvietnam/healthvietnam.com\" target=\"_blank\" rel=\"noopener noreferrer\">官方 Repo</a>)",
+  "config": {
+    "type": "http",
+    "url": "https://healthvietnam.com/mcp",
+    "tools": ["*"]
+  }
+}
